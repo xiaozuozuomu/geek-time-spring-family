@@ -1,0 +1,16 @@
+spring:
+  jpa:
+    hibernate:
+      ddl-auto: none
+    show-sql: true
+    properties:
+      format-sql: true
+      show-sql: true
+  cache:
+    type: redis
+    cache-names: coffee
+    redis:
+      time-to-live: '5000'
+      cache-null-values: 'false'
+  redis:
+    host: localhost

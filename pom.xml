@@ -20,8 +20,22 @@
         <maven.compiler.target>11</maven.compiler.target>
     </properties>
 
+    <dependencies>
+        <dependency>
+            <groupId>com.google.guava</groupId>
+            <artifactId>guava</artifactId>
+            <version>31.0.1-jre</version>
+        </dependency>
+    </dependencies>
+
     <modules>
         <module>hello-spring</module>
+        <module>jdbc</module>
+        <module>OR-Mapping</module>
+        <module>nosql</module>
+        <module>reactive-data-access</module>
+        <module>Web-MVC</module>
+        <module>access-web-resource</module>
     </modules>
 
     <build>

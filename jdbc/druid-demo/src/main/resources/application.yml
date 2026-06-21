@@ -1,0 +1,18 @@
+spring:
+  output:
+    ansi:
+      enabled: always
+  datasource:
+    url: jdbc:h2:mem:foo
+    username: sa
+    druid:
+      initial-size: 5
+      max-active: 5
+      min-idle: 5
+      filters: conn,config,stat,slf4j
+      filter:
+        config:
+          enabled: true
+      test-on-borrow: true
+      test-on-return: true
+      test-while-idle: true
